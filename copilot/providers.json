@@ -1,0 +1,215 @@
+{
+  "providers": [
+    {
+      "name": "fireworks",
+      "type": "openai",
+      "wireApi": "completions",
+      "baseUrl": "https://api.fireworks.ai/inference/v1",
+      "apiKeyCommand": "printenv FIREWORKS_API_KEY"
+    },
+    {
+      "name": "gemini",
+      "type": "openai",
+      "wireApi": "completions",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "apiKeyCommand": "printenv GEMINI_API_KEY"
+    },
+    {
+      "name": "openai",
+      "type": "openai",
+      "wireApi": "responses",
+      "baseUrl": "https://api.openai.com/v1",
+      "apiKeyCommand": "printenv OPENAI_API_KEY"
+    }
+  ],
+  "models": [
+    {
+      "id": "glm-5.3",
+      "provider": "fireworks",
+      "wireModel": "accounts/fireworks/models/glm-5p3",
+      "modelId": "glm-5.3",
+      "name": "GLM 5.3 (Fireworks)",
+      "maxPromptTokens": 786429,
+      "maxContextWindowTokens": 1048573,
+      "maxOutputTokens": 262144,
+      "capabilities": {
+        "supports": {
+          "toolCalls": true,
+          "streaming": true,
+          "vision": false,
+          "reasoning_effort": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      }
+    },
+    {
+      "id": "glm-5.3-flash",
+      "provider": "fireworks",
+      "wireModel": "accounts/fireworks/models/glm-5p3-flash",
+      "modelId": "glm-5.3-flash",
+      "name": "GLM 5.3 Flash (Fireworks)",
+      "maxPromptTokens": 917501,
+      "maxContextWindowTokens": 1048573,
+      "maxOutputTokens": 131072,
+      "capabilities": {
+        "supports": {
+          "toolCalls": true,
+          "streaming": true,
+          "vision": true,
+          "reasoning_effort": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "provider": "fireworks",
+      "wireModel": "accounts/fireworks/models/kimi-k3p2-flash",
+      "modelId": "kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash (Fireworks)",
+      "maxPromptTokens": 908928,
+      "maxContextWindowTokens": 1040000,
+      "maxOutputTokens": 131072,
+      "capabilities": {
+        "supports": {
+          "toolCalls": true,
+          "streaming": true,
+          "vision": true,
+          "reasoning_effort": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      }
+    },
+    {
+      "id": "inkling-2-small",
+      "provider": "fireworks",
+      "wireModel": "accounts/fireworks/models/inkling-2-small",
+      "modelId": "inkling-2-small",
+      "name": "Inkling 2 Small (Fireworks)",
+      "maxPromptTokens": 786432,
+      "maxContextWindowTokens": 1048576,
+      "maxOutputTokens": 262144,
+      "capabilities": {
+        "supports": {
+          "toolCalls": true,
+          "streaming": true,
+          "vision": true,
+          "reasoning_effort": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gemini-helium",
+      "provider": "gemini",
+      "wireModel": "gemini-helium",
+      "modelId": "gemini-helium",
+      "name": "Gemini Helium (BYOK)",
+      "maxPromptTokens": 983040,
+      "maxContextWindowTokens": 1048576,
+      "maxOutputTokens": 65536,
+      "capabilities": {
+        "supports": {
+          "toolCalls": true,
+          "streaming": true,
+          "vision": true,
+          "reasoning_effort": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gemini-4-neon",
+      "provider": "gemini",
+      "wireModel": "gemini-4-neon",
+      "modelId": "gemini-4-neon",
+      "name": "Gemini Neon (BYOK)",
+      "maxPromptTokens": 983040,
+      "maxContextWindowTokens": 1048576,
+      "maxOutputTokens": 65536,
+      "capabilities": {
+        "supports": {
+          "toolCalls": true,
+          "streaming": true,
+          "vision": true,
+          "reasoning_effort": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gpt-6-luna",
+      "provider": "openai",
+      "wireModel": "gpt-6-luna",
+      "modelId": "gpt-6-luna",
+      "name": "GPT-6 Luna (BYOK)",
+      "maxPromptTokens": 922000,
+      "maxContextWindowTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "capabilities": {
+        "supports": {
+          "toolCalls": true,
+          "streaming": true,
+          "vision": true,
+          "reasoning_effort": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "provider": "openai",
+      "wireModel": "gpt-6.2-sol",
+      "modelId": "gpt-6.2-sol",
+      "name": "GPT-6.2 Sol (BYOK)",
+      "maxPromptTokens": 922000,
+      "maxContextWindowTokens": 1050000,
+      "maxOutputTokens": 128000,
+      "capabilities": {
+        "supports": {
+          "toolCalls": true,
+          "streaming": true,
+          "vision": true,
+          "reasoning_effort": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      }
+    }
+  ]
+}
